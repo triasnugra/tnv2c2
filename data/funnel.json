@@ -807,5 +807,45 @@
     "pemicu": "wolf"
    }
   ]
+ },
+ {
+  "d": "2026-11-29",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 1,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 22,
+   "usang-umur": 5,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 2,
+   "melawan-btc": 9,
+   "skor-rendah": 8,
+   "jauh-dari-entry": 7,
+   "sl-lebar": 4,
+   "ruang-target-sempit": 3,
+   "usang-tp-tercapai": 1,
+   "likuiditas-rendah": 7
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": -1.79
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "ETH",
+    "arah": "SHORT",
+    "skor": 71,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "wolf"
+   }
+  ]
  }
 ]
