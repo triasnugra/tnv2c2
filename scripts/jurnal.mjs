@@ -76,7 +76,17 @@ for(const r of rows.filter(r=>r.fwd&&r.agen===PROTO.agen&&RES(r.hasil)&&!r.bm&&(
 // 2) prediksi baru (sekali sehari, setelah candle harian tutup)
 const FUN='data/funnel.json';
 const hr=new Date().getUTCHours();
-if(process.env.FORCE||(hr>=1&&hr<=5)){
+// Jendela sinyal harian: 01:00-11:59 UTC (candle harian tutup 00:00 UTC; batas 12:00 UTC menjaga sinyal tidak jauh dari penutupan).
+// Cron GitHub tidak dijamin tepat waktu (bisa telat/terlewat), jadi jendela dilebarkan dari 01-05 menjadi 01-11 UTC.
+// Sesi sinyal berjalan SEKALI per hari: setelah ada catatan sesi hari ini, run berikutnya hanya menilai jurnal.
+// FORCE=1 (Run workflow > force) tetap memaksa sesi kapan saja. File ini tidak masuk hash mesin, jadi forward test tidak terpengaruh.
+const WIN_START=1,WIN_END=12,inWin=hr>=WIN_START&&hr<WIN_END;
+const sesiSelesai=(()=>{try{return fs.existsSync(FUN)&&JSON.parse(fs.readFileSync(FUN,'utf8')).some(x=>x.d===today)}catch{return false}})();
+if(!process.env.FORCE){
+ if(sesiSelesai)console.log('Sesi sinyal '+today+' sudah ada; run ini hanya menilai jurnal.');
+ else if(!inWin&&hr<WIN_START)console.log('Belum jendela sinyal ('+hr+' UTC < 0'+WIN_START+':00 UTC); run ini hanya menilai jurnal.');
+ else if(!inWin)console.log('::warning::Sesi sinyal '+today+' TERLEWAT: tidak ada run di jendela 0'+WIN_START+'-'+WIN_END+' UTC (kini '+hr+' UTC). Jalankan workflow manual dengan force bila ingin sinyal terlambat.')}
+if(process.env.FORCE||(inWin&&!sesiSelesai)){try{
  const t=await bj('ticker/24hr');
  const top=t.filter(x=>x.symbol.endsWith('USDT')&&!NOT.test(x.symbol.slice(0,-4))).sort((a,b)=>b.quoteVolume-a.quoteVolume).slice(0,40);
  const rej={},scan=async(sym,ctx)=>{try{const sc=scanInput(await kl(sym+'USDT'));return {s:sym,...feat(sc.bars,sc.qv,ctx)}}catch(e){bumpCount(rej,'data-tidak-valid');if(!/data-tidak-valid|kurang|lengkap/.test(e.message))console.log('scan gagal',sym,e.message);return null}};
@@ -114,6 +124,7 @@ if(process.env.FORCE||(hr>=1&&hr<=5)){
     for(const o of j.hasil||[]){const as=String(o.aset||'').toUpperCase();if(px[as])addRow(`${n} (${mode})`,as,o,px[as],al)}
     console.log(n,mode,'ok')}catch(e){console.log(n,mode,'gagal:',e.message)}
    await sleep(2500)}}
+}catch(e){console.log('::error::Sesi sinyal gagal: '+(e&&e.message||e)+' (jurnal yang sudah dinilai tetap disimpan; run berikutnya di jendela akan mencoba lagi)');process.exitCode=1}
 }
 fs.mkdirSync('data',{recursive:true});
 fs.writeFileSync(F,JSON.stringify(rows,null,1));
