@@ -11544,8 +11544,8 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.05,
   "trig": "wolf",
   "score": 70,
   "grade": "B",
@@ -11555,7 +11555,20 @@
   "sv": 2,
   "seq": 311,
   "prev": "2d7189209d03354fc6c9",
-  "h": "eec743a2b8249975f9c1"
+  "h": "eec743a2b8249975f9c1",
+  "tx": 1796099020302,
+  "bm": {
+   "e": 9.076,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795755600000
+  },
+  "bi": {
+   "e": 9.076,
+   "h": "kedaluwarsa",
+   "R": 0.522,
+   "tx": 1796099020302
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|BTC",
