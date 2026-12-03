@@ -925,5 +925,53 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-03",
+  "mesin": "2.0",
+  "dipindai": 35,
+  "kandidat": 12,
+  "dicatat": 2,
+  "ditolak": {
+   "data-tidak-valid": 5,
+   "tanpa-pemicu": 6,
+   "sl-lebar": 5,
+   "ruang-target-sempit": 5,
+   "jauh-dari-entry": 10,
+   "usang-umur": 1,
+   "usang-tp-tercapai": 3,
+   "usang-sudah-berjalan": 2,
+   "melawan-btc": 3,
+   "skor-rendah": 7,
+   "likuiditas-rendah": 5,
+   "klaster-pasar": 10
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": -1.8
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "NVDAB",
+    "arah": "SHORT",
+    "skor": 79,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "BNB",
+    "arah": "SHORT",
+    "skor": 78,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
