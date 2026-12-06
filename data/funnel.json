@@ -1052,5 +1052,43 @@
    "alasan": []
   },
   "dicatat_detail": []
+ },
+ {
+  "d": "2026-12-06",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 1,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "usang-umur": 20,
+   "usang-tp-tercapai": 28,
+   "jauh-dari-entry": 31,
+   "skor-rendah": 8,
+   "melawan-btc": 3,
+   "btc-momentum-lawan": 3,
+   "tanpa-pemicu": 6,
+   "ruang-target-sempit": 3,
+   "sl-lebar": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": -26.9
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "CKB",
+    "arah": "SHORT",
+    "skor": 78,
+    "grade": "A",
+    "umur": 0,
+    "pemicu": "fib"
+   }
+  ]
  }
 ]

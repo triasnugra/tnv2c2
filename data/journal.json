@@ -11871,5 +11871,33 @@
    "R": -1,
    "tx": 1796421600000
   }
+ },
+ {
+  "id": "2026-12-06|Aturan Eliz|CKB",
+  "waktu": "2026-12-06 04:34 UTC",
+  "t": 1796531653541,
+  "due": 1797136453541,
+  "agen": "Aturan Eliz",
+  "aset": "CKB",
+  "arah": "SHORT",
+  "entry": 0.0018327,
+  "sl": 0.0020046,
+  "tp": 0.001489,
+  "harga_awal": 0.001803,
+  "keyakinan": "",
+  "alasan": "Fib 0.75 tren turun, searah tren",
+  "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "fib",
+  "score": 78,
+  "grade": "A",
+  "age": 0,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 320,
+  "prev": "8ddd9132af7c41fb145d",
+  "h": "4532fea92d1670dbba01"
  }
 ]
