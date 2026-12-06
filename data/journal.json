@@ -11887,8 +11887,8 @@
   "keyakinan": "",
   "alasan": "Fib 0.75 tren turun, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "trig": "fib",
   "score": 78,
   "grade": "A",
@@ -11898,6 +11898,7 @@
   "sv": 2,
   "seq": 320,
   "prev": "8ddd9132af7c41fb145d",
-  "h": "4532fea92d1670dbba01"
+  "h": "4532fea92d1670dbba01",
+  "tx": 1796532300000
  }
 ]
