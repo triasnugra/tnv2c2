@@ -11736,8 +11736,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "trig": "mon",
   "score": 79,
   "grade": "A",
@@ -11747,7 +11747,20 @@
   "sv": 2,
   "seq": 316,
   "prev": "a39c3a9ca548daabec52",
-  "h": "3b6f38cf3b97057f59b9"
+  "h": "3b6f38cf3b97057f59b9",
+  "tx": 1796652000000,
+  "bm": {
+   "e": 152.13,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796652000000
+  },
+  "bi": {
+   "e": 152.13,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796392800000
+  }
  },
  {
   "id": "2026-12-03|Aturan Eliz|BNB",
