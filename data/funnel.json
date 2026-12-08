@@ -1121,5 +1121,31 @@
    "alasan": []
   },
   "dicatat_detail": []
+ },
+ {
+  "d": "2026-12-08",
+  "mesin": "2.0",
+  "dipindai": 37,
+  "kandidat": 0,
+  "dicatat": 0,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "tanpa-pemicu": 33,
+   "jauh-dari-entry": 3,
+   "melawan-btc": 2,
+   "skor-rendah": 2,
+   "sl-lebar": 1,
+   "ruang-target-sempit": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 4.24
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": []
  }
 ]
