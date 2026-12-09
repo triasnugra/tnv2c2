@@ -11667,8 +11667,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, OBV divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.76,
   "trig": "mon",
   "score": 83,
   "grade": "A",
@@ -11678,7 +11678,20 @@
   "sv": 2,
   "seq": 314,
   "prev": "a57b959e24047553ede0",
-  "h": "33aaf2c4fd215b5e3255"
+  "h": "33aaf2c4fd215b5e3255",
+  "tx": 1796803889483,
+  "bm": {
+   "e": 135.61,
+   "h": "kedaluwarsa",
+   "R": 0.389,
+   "tx": 1796803889483
+  },
+  "bi": {
+   "e": 135.61,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796472000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|SOL",
