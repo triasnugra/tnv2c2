@@ -11966,7 +11966,19 @@
   "seq": 321,
   "prev": "4532fea92d1670dbba01",
   "h": "5de28b739679042684a9",
-  "tx": 1797019200000
+  "tx": 1797019200000,
+  "bm": {
+   "e": 135.27,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797001200000
+  },
+  "bi": {
+   "e": 135.27,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797343200000
+  }
  },
  {
   "id": "2026-12-11|Aturan Eliz|XRP",
@@ -12039,8 +12051,8 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "wolf",
   "score": 78,
   "grade": "A",
@@ -12050,7 +12062,8 @@
   "sv": 2,
   "seq": 324,
   "prev": "a72c31777ccd54004c91",
-  "h": "070f8353249411de7e85"
+  "h": "070f8353249411de7e85",
+  "tx": 1797386400000
  },
  {
   "id": "2026-12-12|Aturan Eliz|XLM",
@@ -12079,5 +12092,61 @@
   "seq": 325,
   "prev": "070f8353249411de7e85",
   "h": "346ec5e9ecffc98a8cc1"
+ },
+ {
+  "id": "2026-12-16|Aturan Eliz|TRX",
+  "waktu": "2026-12-16 04:59 UTC",
+  "t": 1797397168647,
+  "due": 1798001968647,
+  "agen": "Aturan Eliz",
+  "aset": "TRX",
+  "arah": "SHORT",
+  "entry": 0.2793,
+  "sl": 0.28768,
+  "tp": 0.26254,
+  "harga_awal": 0.2792,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 83,
+  "grade": "A",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 326,
+  "prev": "346ec5e9ecffc98a8cc1",
+  "h": "f8b0ca24b9c3a15eb577"
+ },
+ {
+  "id": "2026-12-16|Aturan Eliz|SPCXB",
+  "waktu": "2026-12-16 04:59 UTC",
+  "t": 1797397168647,
+  "due": 1798001968647,
+  "agen": "Aturan Eliz",
+  "aset": "SPCXB",
+  "arah": "SHORT",
+  "entry": 148.82,
+  "sl": 155.06,
+  "tp": 136.34,
+  "harga_awal": 148.5,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 60,
+  "grade": "B",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 327,
+  "prev": "f8b0ca24b9c3a15eb577",
+  "h": "ba2909c77378b9399af5"
  }
 ]
