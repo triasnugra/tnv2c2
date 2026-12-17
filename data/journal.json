@@ -12164,8 +12164,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "mon",
   "score": 73,
   "grade": "B",
@@ -12175,6 +12175,7 @@
   "sv": 2,
   "seq": 328,
   "prev": "ba2909c77378b9399af5",
-  "h": "bb41992ce51b41c087c1"
+  "h": "bb41992ce51b41c087c1",
+  "tx": 1797516000000
  }
 ]
