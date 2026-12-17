@@ -12148,5 +12148,33 @@
   "seq": 327,
   "prev": "f8b0ca24b9c3a15eb577",
   "h": "ba2909c77378b9399af5"
+ },
+ {
+  "id": "2026-12-17|Aturan Eliz|ENA",
+  "waktu": "2026-12-17 03:10 UTC",
+  "t": 1797477015402,
+  "due": 1798081815402,
+  "agen": "Aturan Eliz",
+  "aset": "ENA",
+  "arah": "SHORT",
+  "entry": 0.1057,
+  "sl": 0.11764,
+  "tp": 0.081814,
+  "harga_awal": 0.1022,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 73,
+  "grade": "B",
+  "age": 2,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 328,
+  "prev": "ba2909c77378b9399af5",
+  "h": "bb41992ce51b41c087c1"
  }
 ]

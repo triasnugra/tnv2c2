@@ -1449,5 +1449,45 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-17",
+  "mesin": "2.0",
+  "dipindai": 37,
+  "kandidat": 2,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "tanpa-pemicu": 15,
+   "ruang-target-sempit": 4,
+   "skor-rendah": 11,
+   "melawan-btc": 10,
+   "btc-momentum-lawan": 10,
+   "jauh-dari-entry": 9,
+   "sl-lebar": 5,
+   "usang-umur": 2,
+   "usang-sl-tertembus": 1,
+   "likuiditas-rendah": 5,
+   "cooldown-sl": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": -7.49
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "ENA",
+    "arah": "SHORT",
+    "skor": 73,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
