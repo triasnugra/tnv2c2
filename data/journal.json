@@ -12162,8 +12162,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "mon",
   "score": 60,
   "grade": "B",
@@ -12173,7 +12173,8 @@
   "sv": 2,
   "seq": 327,
   "prev": "f8b0ca24b9c3a15eb577",
-  "h": "ba2909c77378b9399af5"
+  "h": "ba2909c77378b9399af5",
+  "tx": 1797624000000
  },
  {
   "id": "2026-12-17|Aturan Eliz|ENA",
