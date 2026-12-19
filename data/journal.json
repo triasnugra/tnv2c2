@@ -12204,5 +12204,33 @@
   "prev": "ba2909c77378b9399af5",
   "h": "bb41992ce51b41c087c1",
   "tx": 1797516000000
+ },
+ {
+  "id": "2026-12-19|Aturan Eliz|INIT",
+  "waktu": "2026-12-19 01:32 UTC",
+  "t": 1797643977900,
+  "due": 1798248777900,
+  "agen": "Aturan Eliz",
+  "aset": "INIT",
+  "arah": "SHORT",
+  "entry": 0.27484,
+  "sl": 0.316,
+  "tp": 0.19252,
+  "harga_awal": 0.26965,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "dd",
+  "score": 65,
+  "grade": "B",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 329,
+  "prev": "bb41992ce51b41c087c1",
+  "h": "1b627affb7e0bc8d8fdc"
  }
 ]

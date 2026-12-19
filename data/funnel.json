@@ -1523,5 +1523,46 @@
    ]
   },
   "dicatat_detail": []
+ },
+ {
+  "d": "2026-12-19",
+  "mesin": "2.0",
+  "dipindai": 37,
+  "kandidat": 1,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "tanpa-pemicu": 19,
+   "usang-umur": 6,
+   "usang-sl-tertembus": 3,
+   "usang-sudah-berjalan": 4,
+   "jauh-dari-entry": 15,
+   "melawan-btc": 14,
+   "skor-rendah": 12,
+   "usang-tp-tercapai": 8,
+   "sl-lebar": 1,
+   "likuiditas-rendah": 3
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 3.24
+  },
+  "proteksi": {
+   "level": "waspada",
+   "alasan": [
+    "4 SL berturut-turut"
+   ]
+  },
+  "dicatat_detail": [
+   {
+    "s": "INIT",
+    "arah": "SHORT",
+    "skor": 65,
+    "grade": "B",
+    "umur": 1,
+    "pemicu": "dd"
+   }
+  ]
  }
 ]
