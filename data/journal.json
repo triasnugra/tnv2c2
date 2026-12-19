@@ -12089,7 +12089,19 @@
   "seq": 324,
   "prev": "a72c31777ccd54004c91",
   "h": "070f8353249411de7e85",
-  "tx": 1797386400000
+  "tx": 1797386400000,
+  "bm": {
+   "e": 38.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797382800000
+  },
+  "bi": {
+   "e": 38.4,
+   "h": "kedaluwarsa",
+   "R": 1.768,
+   "tx": 1797671909323
+  }
  },
  {
   "id": "2026-12-12|Aturan Eliz|XLM",
@@ -12106,8 +12118,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.57,
   "trig": "mon",
   "score": 75,
   "grade": "A",
@@ -12117,7 +12129,20 @@
   "sv": 2,
   "seq": 325,
   "prev": "070f8353249411de7e85",
-  "h": "346ec5e9ecffc98a8cc1"
+  "h": "346ec5e9ecffc98a8cc1",
+  "tx": 1797671909323,
+  "bm": {
+   "e": 0.123,
+   "h": "kedaluwarsa",
+   "R": 0.185,
+   "tx": 1797671909323
+  },
+  "bi": {
+   "e": 0.123,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|TRX",
@@ -12220,8 +12245,8 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "dd",
   "score": 65,
   "grade": "B",
@@ -12231,6 +12256,7 @@
   "sv": 2,
   "seq": 329,
   "prev": "bb41992ce51b41c087c1",
-  "h": "1b627affb7e0bc8d8fdc"
+  "h": "1b627affb7e0bc8d8fdc",
+  "tx": 1797656400000
  }
 ]
