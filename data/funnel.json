@@ -1564,5 +1564,35 @@
     "pemicu": "dd"
    }
   ]
+ },
+ {
+  "d": "2026-12-20",
+  "mesin": "2.0",
+  "dipindai": 37,
+  "kandidat": 0,
+  "dicatat": 0,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "tanpa-pemicu": 20,
+   "jauh-dari-entry": 15,
+   "melawan-btc": 13,
+   "skor-rendah": 13,
+   "usang-umur": 11,
+   "usang-sl-tertembus": 5,
+   "usang-sudah-berjalan": 7,
+   "btc-momentum-lawan": 4,
+   "usang-tp-tercapai": 9,
+   "likuiditas-rendah": 7
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 6.9
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": []
  }
 ]
