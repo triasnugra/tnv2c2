@@ -12159,8 +12159,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.55,
   "trig": "mon",
   "score": 83,
   "grade": "A",
@@ -12170,7 +12170,20 @@
   "sv": 2,
   "seq": 326,
   "prev": "346ec5e9ecffc98a8cc1",
-  "h": "f8b0ca24b9c3a15eb577"
+  "h": "f8b0ca24b9c3a15eb577",
+  "tx": 1798001968647,
+  "bm": {
+   "e": 0.2816,
+   "h": "kedaluwarsa",
+   "R": -0.274,
+   "tx": 1798001968647
+  },
+  "bi": {
+   "e": 0.2816,
+   "h": "kedaluwarsa",
+   "R": 0.274,
+   "tx": 1798001968647
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|SPCXB",
@@ -12199,7 +12212,19 @@
   "seq": 327,
   "prev": "f8b0ca24b9c3a15eb577",
   "h": "ba2909c77378b9399af5",
-  "tx": 1797624000000
+  "tx": 1797624000000,
+  "bm": {
+   "e": 150.18,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797645600000
+  },
+  "bi": {
+   "e": 150.18,
+   "h": "kedaluwarsa",
+   "R": 0.183,
+   "tx": 1798001968647
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|ENA",
