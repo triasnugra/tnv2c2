@@ -1654,5 +1654,60 @@
    "alasan": []
   },
   "dicatat_detail": []
+ },
+ {
+  "d": "2026-12-23",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 4,
+  "dicatat": 3,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 19,
+   "usang-tp-tercapai": 9,
+   "jauh-dari-entry": 15,
+   "melawan-btc": 13,
+   "usang-umur": 9,
+   "skor-rendah": 11,
+   "usang-sl-tertembus": 3,
+   "usang-sudah-berjalan": 5,
+   "likuiditas-rendah": 1,
+   "batas-portofolio": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 2.03
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "PEPE",
+    "arah": "SHORT",
+    "skor": 80,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "ENA",
+    "arah": "SHORT",
+    "skor": 80,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "LTC",
+    "arah": "SHORT",
+    "skor": 75,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
