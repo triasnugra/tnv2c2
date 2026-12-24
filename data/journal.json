@@ -12391,5 +12391,33 @@
   "seq": 332,
   "prev": "e9a7081f456132490d34",
   "h": "cf03093aff0ccb1a7a5f"
+ },
+ {
+  "id": "2026-12-24|Aturan Eliz|HOME",
+  "waktu": "2026-12-24 03:05 UTC",
+  "t": 1798081511753,
+  "due": 1798686311753,
+  "agen": "Aturan Eliz",
+  "aset": "HOME",
+  "arah": "SHORT",
+  "entry": 0.0082,
+  "sl": 0.0090907,
+  "tp": 0.0064186,
+  "harga_awal": 0.00807,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 88,
+  "grade": "A",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 333,
+  "prev": "cf03093aff0ccb1a7a5f",
+  "h": "62c425d37dd786bdb235"
  }
 ]

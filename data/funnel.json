@@ -1709,5 +1709,45 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-24",
+  "mesin": "2.0",
+  "dipindai": 36,
+  "kandidat": 6,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 4,
+   "tanpa-pemicu": 16,
+   "usang-tp-tercapai": 9,
+   "jauh-dari-entry": 12,
+   "melawan-btc": 13,
+   "usang-umur": 8,
+   "usang-sl-tertembus": 3,
+   "usang-sudah-berjalan": 4,
+   "skor-rendah": 10,
+   "likuiditas-rendah": 4,
+   "klaster-pasar": 4,
+   "duplikat-aktif": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 1.35
+  },
+  "proteksi": {
+   "level": "ok",
+   "alasan": []
+  },
+  "dicatat_detail": [
+   {
+    "s": "HOME",
+    "arah": "SHORT",
+    "skor": 88,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
