@@ -12407,8 +12407,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "mon",
   "score": 88,
   "grade": "A",
@@ -12418,6 +12418,7 @@
   "sv": 2,
   "seq": 333,
   "prev": "cf03093aff0ccb1a7a5f",
-  "h": "62c425d37dd786bdb235"
+  "h": "62c425d37dd786bdb235",
+  "tx": 1798131600000
  }
 ]
