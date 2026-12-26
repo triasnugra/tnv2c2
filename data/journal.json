@@ -12420,5 +12420,33 @@
   "prev": "cf03093aff0ccb1a7a5f",
   "h": "62c425d37dd786bdb235",
   "tx": 1798131600000
+ },
+ {
+  "id": "2026-12-26|Aturan Eliz|UNI",
+  "waktu": "2026-12-26 02:33 UTC",
+  "t": 1798252383394,
+  "due": 1798857183394,
+  "agen": "Aturan Eliz",
+  "aset": "UNI",
+  "arah": "SHORT",
+  "entry": 4.492,
+  "sl": 4.7694,
+  "tp": 3.9371,
+  "harga_awal": 4.474,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim",
+  "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 60,
+  "grade": "B",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 334,
+  "prev": "62c425d37dd786bdb235",
+  "h": "73e43a278a2b6d952006"
  }
 ]
