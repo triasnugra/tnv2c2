@@ -1823,5 +1823,36 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-27",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 0,
+  "dicatat": 0,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 18,
+   "usang-umur": 9,
+   "usang-tp-tercapai": 6,
+   "jauh-dari-entry": 13,
+   "melawan-btc": 9,
+   "skor-rendah": 9,
+   "likuiditas-rendah": 13,
+   "sl-lebar": 3,
+   "ruang-target-sempit": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 4.84
+  },
+  "proteksi": {
+   "level": "waspada",
+   "alasan": [
+    "10 trade terakhir -3.2R"
+   ]
+  },
+  "dicatat_detail": []
  }
 ]
