@@ -12448,5 +12448,33 @@
   "seq": 334,
   "prev": "62c425d37dd786bdb235",
   "h": "73e43a278a2b6d952006"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|DOGE",
+  "waktu": "2026-12-28 01:46 UTC",
+  "t": 1798422404223,
+  "due": 1799027204223,
+  "agen": "Aturan Eliz",
+  "aset": "DOGE",
+  "arah": "SHORT",
+  "entry": 0.04888,
+  "sl": 0.051818,
+  "tp": 0.043004,
+  "harga_awal": 0.04804,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 70,
+  "grade": "B",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 335,
+  "prev": "73e43a278a2b6d952006",
+  "h": "222dc6c9e2b55af4b125"
  }
 ]
