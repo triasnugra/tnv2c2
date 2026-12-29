@@ -12448,8 +12448,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "mon",
   "score": 60,
   "grade": "B",
@@ -12459,7 +12459,8 @@
   "sv": 2,
   "seq": 334,
   "prev": "62c425d37dd786bdb235",
-  "h": "73e43a278a2b6d952006"
+  "h": "73e43a278a2b6d952006",
+  "tx": 1798513200000
  },
  {
   "id": "2026-12-28|Aturan Eliz|DOGE",

@@ -2,11 +2,11 @@
 
 - Mulai: 2026-10-29T10:55:51.116Z | agen: Aturan Eliz | mesin terkunci: c7f151a420fb0701
 - Integritas jurnal: OK (335 baris tersegel, ujung rantai 222dc6c9e2b55af4b125)
-- Tercatat sesuai protokol: 45 (selesai 40, menunggu 5, dilewati dedupe 0)
+- Tercatat sesuai protokol: 45 (selesai 41, menunggu 4, dilewati dedupe 0)
 
 ## Kemajuan menuju evaluasi
 
-- Trade terisi: 28 dari 150
+- Trade terisi: 29 dari 150
 - Minggu berbeda: 9 dari 20
 
 **BELUM BOLEH DIEVALUASI.** Angka kinerja sengaja disembunyikan sampai kedua syarat terpenuhi. Melihat hasil di tengah jalan lalu mengubah aturan adalah cara paling umum untuk merusak uji ini.
