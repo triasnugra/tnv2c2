@@ -12489,5 +12489,33 @@
   "seq": 335,
   "prev": "73e43a278a2b6d952006",
   "h": "222dc6c9e2b55af4b125"
+ },
+ {
+  "id": "2026-12-30|Aturan Eliz|ETH",
+  "waktu": "2026-12-30 02:56 UTC",
+  "t": 1798599368012,
+  "due": 1799204168012,
+  "agen": "Aturan Eliz",
+  "aset": "ETH",
+  "arah": "SHORT",
+  "entry": 1583.9,
+  "sl": 1669.1,
+  "tp": 1413.4,
+  "harga_awal": 1537.76,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "trig": "mon",
+  "score": 86,
+  "grade": "A",
+  "age": 1,
+  "engine": "c7f151a420fb0701",
+  "fwd": 1,
+  "sv": 2,
+  "seq": 336,
+  "prev": "222dc6c9e2b55af4b125",
+  "h": "8789eef878148cfe8a46"
  }
 ]

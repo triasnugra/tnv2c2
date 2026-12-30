@@ -1923,5 +1923,44 @@
    ]
   },
   "dicatat_detail": []
+ },
+ {
+  "d": "2026-12-30",
+  "mesin": "2.0",
+  "dipindai": 37,
+  "kandidat": 10,
+  "dicatat": 1,
+  "ditolak": {
+   "data-tidak-valid": 4,
+   "tanpa-pemicu": 18,
+   "usang-sl-tertembus": 1,
+   "melawan-btc": 1,
+   "skor-rendah": 1,
+   "jauh-dari-entry": 7,
+   "sl-lebar": 3,
+   "likuiditas-rendah": 4,
+   "klaster-pasar": 8
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": -2.58
+  },
+  "proteksi": {
+   "level": "berhenti",
+   "alasan": [
+    "10 trade terakhir -6.2R"
+   ]
+  },
+  "dicatat_detail": [
+   {
+    "s": "ETH",
+    "arah": "SHORT",
+    "skor": 86,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
