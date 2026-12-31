@@ -1962,5 +1962,63 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-31",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 3,
+  "dicatat": 3,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 27,
+   "usang-umur": 2,
+   "usang-tp-tercapai": 2,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 2,
+   "jauh-dari-entry": 6,
+   "melawan-btc": 4,
+   "skor-rendah": 3,
+   "sl-lebar": 1,
+   "ruang-target-sempit": 1,
+   "likuiditas-rendah": 2
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 1.46
+  },
+  "proteksi": {
+   "level": "waspada",
+   "alasan": [
+    "10 trade terakhir -4.3R"
+   ]
+  },
+  "dicatat_detail": [
+   {
+    "s": "SNDKB",
+    "arah": "SHORT",
+    "skor": 75,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "LINK",
+    "arah": "SHORT",
+    "skor": 65,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "mon"
+   },
+   {
+    "s": "PUMP",
+    "arah": "SHORT",
+    "skor": 60,
+    "grade": "B",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
