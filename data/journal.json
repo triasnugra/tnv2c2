@@ -12640,8 +12640,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "trig": "mon",
   "score": 60,
   "grade": "B",
@@ -12651,6 +12651,7 @@
   "sv": 2,
   "seq": 339,
   "prev": "a10d5a9e81a2ea0978c0",
-  "h": "5586c81e38fb444dbe7b"
+  "h": "5586c81e38fb444dbe7b",
+  "tx": 1798718400000
  }
 ]
