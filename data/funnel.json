@@ -2020,5 +2020,54 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2027-01-01",
+  "mesin": "2.0",
+  "dipindai": 38,
+  "kandidat": 8,
+  "dicatat": 2,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 17,
+   "usang-umur": 2,
+   "usang-tp-tercapai": 6,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 1,
+   "jauh-dari-entry": 12,
+   "melawan-btc": 4,
+   "skor-rendah": 4,
+   "likuiditas-rendah": 1,
+   "klaster-pasar": 6
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "ret3d": 0.73
+  },
+  "proteksi": {
+   "level": "waspada",
+   "alasan": [
+    "10 trade terakhir -4.3R"
+   ]
+  },
+  "dicatat_detail": [
+   {
+    "s": "SOL",
+    "arah": "SHORT",
+    "skor": 85,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "BNB",
+    "arah": "SHORT",
+    "skor": 83,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
