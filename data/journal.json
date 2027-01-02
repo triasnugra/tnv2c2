@@ -12528,8 +12528,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "trig": "mon",
   "score": 70,
   "grade": "B",
@@ -12539,7 +12539,8 @@
   "sv": 2,
   "seq": 335,
   "prev": "73e43a278a2b6d952006",
-  "h": "222dc6c9e2b55af4b125"
+  "h": "222dc6c9e2b55af4b125",
+  "tx": 1798902000000
  },
  {
   "id": "2026-12-30|Aturan Eliz|ETH",
@@ -12612,8 +12613,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "trig": "mon",
   "score": 65,
   "grade": "B",
@@ -12623,7 +12624,20 @@
   "sv": 2,
   "seq": 338,
   "prev": "e5d4ad163bf64dee9c32",
-  "h": "a10d5a9e81a2ea0978c0"
+  "h": "a10d5a9e81a2ea0978c0",
+  "tx": 1798902000000,
+  "bm": {
+   "e": 7.817,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798898400000
+  },
+  "bi": {
+   "e": 7.817,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798732800000
+  }
  },
  {
   "id": "2026-12-31|Aturan Eliz|PUMP",
